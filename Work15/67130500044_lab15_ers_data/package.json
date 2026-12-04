@@ -1,0 +1,32 @@
+{
+  "name": "event_registrstion_system",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "json-server db.json -p 3000",
+    "dev:all": "concurrently -n api,web -c magenta,cyan \"npm:server\" \"npm:dev\"",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router": "^7.18.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@vitejs/plugin-react": "^6.1.1",
+    "concurrently": "^10.0.6",
+    "cypress": "^16.0.0",
+    "json-server": "^1.0.0-beta.15",
+    "oxlint": "^1.81.0",
+    "start-server-and-test": "^3.0.13",
+    "typescript": "~6.0.2",
+    "vite": "^8.3.0"
+  }
+}
